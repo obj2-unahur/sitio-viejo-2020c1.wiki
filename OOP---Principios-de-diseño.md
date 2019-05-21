@@ -1,6 +1,14 @@
+* # Encapsular el cambio
+**_"Identificar las partes de la aplicación que varian de las que se mentienen constantes y encapsularlas"_**
+
+Si se indentifica un comportamiento que cambia en cada requerimiento nuevo, el mismo tiene que ser extraído y separado del que no se modifica.
+Así de simple como se ve, este principio de diseño es la base principal de la mayoría de los patrones de diseño.
+
 * # Open-Closed 
 
-Clases deben estar abiertas para extensiones pero cerradas para cambios. El objetivo es crear clases que se puedan extender fácilmente para incorporar nuevos comportamientos sin modificar el código existente.
+_**"Clases deben estar abiertas para extensiones pero cerradas para cambios"**_
+
+El objetivo es crear clases que se puedan extender fácilmente para incorporar nuevos comportamientos sin modificar el código existente.
 Esto nos permite lograr diseños que sean mas resilientes a cambios necesarios para satisfacer nuevos requerimientos.
 
 Si bien parece contradictorio, hay técnicas que nos permiten lograr que una clase sea cerrada para modificaciones pero abierta para extensiones.
