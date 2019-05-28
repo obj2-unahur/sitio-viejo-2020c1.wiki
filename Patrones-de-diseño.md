@@ -1,17 +1,21 @@
 # Patrones de diseño
 
-- [Patrones de comportamiento](#patrones-de-comportamiento)
+Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces.
+
+Un patrón de diseño resulta ser una solución a un problema de diseño. Para que una solución sea considerada un patrón debe poseer ciertas características. Una de ellas es que debe haber comprobado su efectividad resolviendo problemas similares en ocasiones anteriores. Otra es que debe ser reutilizable, lo que significa que es aplicable a diferentes problemas de diseño en distintas circunstancias.
+
+Existen 3 categorias principales:
+
+- [Patrones de arquitectura](#patrones-de-arquitectura)
   * [Decorator](#decorator)
-    + [Ejemplo #1](#ejemplos)
+    + [Ejemplos](#ejemplos)
+
+- [Patrones de comportamiento](#patrones-de-comportamiento)
   * [Strategy](#strategy)
   * [Template Method](#template-method)
   * [Observer](#observer)
 
-## Patrones de comportamiento
-
-Los patrones de diseño son unas técnicas para resolver problemas comunes en el desarrollo de software y otros ámbitos referentes al diseño de interacción o interfaces.
-
-Un patrón de diseño resulta ser una solución a un problema de diseño. Para que una solución sea considerada un patrón debe poseer ciertas características. Una de ellas es que debe haber comprobado su efectividad resolviendo problemas similares en ocasiones anteriores. Otra es que debe ser reutilizable, lo que significa que es aplicable a diferentes problemas de diseño en distintas circunstancias
+## Patrones de arquitectura
 
 ### Decorator
 
@@ -21,6 +25,8 @@ El patrón Decorator responde a la necesidad de añadir dinámicamente funcional
 
 #### Ejemplos
 * Ejercicio restaurante [Solución restaurante](https://github.com/obj2-unahur/pumper-nic/tree/completo)
+
+## Patrones de comportamiento
 
 ### Strategy
 
