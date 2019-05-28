@@ -1,11 +1,11 @@
-# Patrones de diseño
-
-- [Patrones de comportamiento](###Patrones%201%20de%201%20comportamiento)
+- [Patrones de comportamiento](##Patrones%201%20de%201%20comportamiento)
   * [Decorator](###Decorator)
     + [Ejemplo #1](###Ejemplo%201%20#1)
   * [Strategy](###Strategy)
   * [Template Method](###Template%201%20Method)
   * [Observer](###Observer)
+
+# Patrones de diseño
 
 ## Patrones de comportamiento
 
