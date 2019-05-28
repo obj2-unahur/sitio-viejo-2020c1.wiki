@@ -1,8 +1,8 @@
-- [Patrones de comportamiento](##Patrones%201%20de%201%20comportamiento)
+- [Patrones de comportamiento](#Patrones%20%20de%20%20comportamiento)
   * [Decorator](###Decorator)
-    + [Ejemplo #1](###Ejemplo%201%20#1)
+    + [Ejemplo #1](###Ejemplo%20%20#1)
   * [Strategy](###Strategy)
-  * [Template Method](###Template%201%20Method)
+  * [Template Method](###Template%20%20Method)
   * [Observer](###Observer)
 
 # Patrones de diseño
