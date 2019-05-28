@@ -34,6 +34,9 @@ El patrón Strategy es un patrón de diseño para el desarrollo de software. Se 
 
 [[https://github.com/obj2-unahur/obj2-unahur.github.io/blob/master/images/strategy_pattern_uml_diagram.jpg|alt=octocat]]
 
+#### Ejemplos
+* [Simulador Autos](https://github.com/obj2-unahur/simulador-autos/tree/completo)
+
 ### Template Method
 
 En ingeniería de software, el patrón de método de la plantilla es un patrón de diseño de comportamiento que define el esqueleto de programa de un algoritmo en un método, llamado método de plantilla, el cual difiere algunos pasos a las subclases.1​ Permite redefinir ciertos pasos seguros de un algoritmo sin cambiar la estructura del algoritmo.
