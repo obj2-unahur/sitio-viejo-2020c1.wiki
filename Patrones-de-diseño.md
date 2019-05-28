@@ -1,11 +1,11 @@
-- [Patrones de comportamiento](#Patrones%20%20de%20%20comportamiento)
-  * [Decorator](###Decorator)
-    + [Ejemplo #1](###Ejemplo%20%20#1)
-  * [Strategy](###Strategy)
-  * [Template Method](###Template%20%20Method)
-  * [Observer](###Observer)
-
 # Patrones de diseño
+
+- [Patrones de comportamiento](#patrones-de-comportamiento)
+  * [Decorator](#decorator)
+    + [Ejemplo #1](#ejemplos)
+  * [Strategy](#strategy)
+  * [Template Method](#template-method)
+  * [Observer](#observer)
 
 ## Patrones de comportamiento
 
@@ -18,6 +18,9 @@ Un patrón de diseño resulta ser una solución a un problema de diseño. Para q
 El patrón Decorator responde a la necesidad de añadir dinámicamente funcionalidad a un Objeto. Esto nos permite no tener que crear sucesivas clases que hereden de la primera incorporando la nueva funcionalidad, sino otras que la implementan y se asocian a la primera.
 
 [[https://github.com/obj2-unahur/obj2-unahur.github.io/blob/master/images/decorator_pattern_uml_diagram.jpg|alt=octocat]]
+
+#### Ejemplos
+* Ejercicio restaurante [Solución restaurante](https://github.com/obj2-unahur/pumper-nic/tree/completo)
 
 ### Strategy
 
